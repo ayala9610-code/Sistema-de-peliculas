@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema de Películas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <h1><span class="logo-red">Portal </span>Peliculas</h1>
+    </header>
+
+    <section class="hero">
+      <iframe
+        class="video-bg"
+        src="https://www.youtube.com/embed/N1GAypxl3XE?autoplay=1&mute=1&loop=1&playlist=N1GAypxl3XE&controls=0&modestbranding=1"
+        frameborder="0"
+        allow="autoplay; fullscreen"
+      >
+      </iframe>
+      <!-- Contenido encima -->
+      <div class="hero-content">
+        <p>Nuevos estrenos</p>
+        <h2>Sistema de Peliculas</h2>
+        <p>Administra tus peliculas</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Registrar Pelicula</h2>
+      <form id="movieForm">
+        <input type="text" id="titulo" placeholder="Título" />
+        <input type="text" id="director" placeholder="Director" />
+        <input type="number" id="anio" placeholder="Año" />
+        <select id="categoria">
+          <option value="">Seleccionar categoria</option>
+          <option>Accion</option>
+          <option>Comedia</option>
+          <option>Drama</option>
+          <option>Terror</option>
+        </select>
+        <button type="submit">Guardar</button>
+      </form>
+      <p id="error" class="error"></p>
+    </section>
+    <section class="filters">
+      <input type="text" id="buscar" placeholder="Buscar por título..." />
+      <select id="filtroCategoria">
+        <option value="Todas">Todas</option>
+        <option>Accion</option>
+        <option>Comedia</option>
+        <option>Drama</option>
+        <option>Terror</option>
+      </select>
+    </section>
+    <section class="movies">
+      <h2>Lista de Peliculas</h2>
+      <div id="listaPeliculas" class="grid"></div>
+    </section>
+    <script src="script.js"></script>
+    <footer class="footer">
+      <p>© 2026 Todos los derechos reservados - Michael Ayala</p>
+    </footer>
+  </body>
+</html>
